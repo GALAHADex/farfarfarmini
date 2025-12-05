@@ -1,0 +1,6 @@
+{
+  "name": "Fardc Game",
+  "short_name": "Fardc",
+  "start_url": "/",
+  "display": "standalone"
+}
